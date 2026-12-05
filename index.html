@@ -65,31 +65,12 @@
   <!-- STICKY MAIN HEADER -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E5E5E5]">
     <div class="max-w-[1440px] mx-auto px-4 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
-      
-      <!-- Brand Logo -->
       <a href="#" class="flex items-center gap-3 group focus:outline-none">
         <div class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-sm" aria-label="Solara Studio Logo">
-            <defs>
-              <linearGradient id="solaraGradTop" x1="18" y1="45" x2="178" y2="128" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#5CE1E6"/>
-                <stop offset="45%" stop-color="#1AB2E8"/>
-                <stop offset="100%" stop-color="#054A91"/>
-              </linearGradient>
-              <linearGradient id="solaraGradMid" x1="22" y1="95" x2="165" y2="145" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#56CFE1"/>
-                <stop offset="55%" stop-color="#0096C7"/>
-                <stop offset="100%" stop-color="#023E8A"/>
-              </linearGradient>
-              <linearGradient id="solaraGradBot" x1="38" y1="125" x2="168" y2="152" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#4CC9F0"/>
-                <stop offset="50%" stop-color="#0077B6"/>
-                <stop offset="100%" stop-color="#032B60"/>
-              </linearGradient>
-            </defs>
-            <path d="M44 92C24 102 18 118 26 130C35 143 66 146 98 140C130 134 156 155 167 146C175 139 170 122 152 110C125 92 72 78 44 92Z" fill="url(#solaraGradMid)"/>
-            <path d="M62 108C48 122 36 149 41 163C47 179 75 178 96 159C113 144 122 138 144 146C163 153 173 142 168 128C160 108 112 94 82 99C72 101 66 104 62 108Z" fill="url(#solaraGradBot)"/>
-            <path d="M55 34C42 45 20 53 16 70C12 87 30 105 56 109C82 113 108 103 130 113C150 122 167 142 176 132C186 121 178 90 156 64C131 35 89 14 66 25C61 27 58 31 55 34Z" fill="url(#solaraGradTop)"/>
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-sm">
+            <path d="M44 92C24 102 18 118 26 130C35 143 66 146 98 140C130 134 156 155 167 146C175 139 170 122 152 110C125 92 72 78 44 92Z" fill="#0096C7"/>
+            <path d="M62 108C48 122 36 149 41 163C47 179 75 178 96 159C113 144 122 138 144 146C163 153 173 142 168 128C160 108 112 94 82 99C72 101 66 104 62 108Z" fill="#0077B6"/>
+            <path d="M55 34C42 45 20 53 16 70C12 87 30 105 56 109C82 113 108 103 130 113C150 122 167 142 176 132C186 121 178 90 156 64C131 35 89 14 66 25C61 27 58 31 55 34Z" fill="#4CC9F0"/>
           </svg>
         </div>
         <div class="flex flex-col">
@@ -98,50 +79,24 @@
         </div>
       </a>
 
-      <!-- Desktop Navigation -->
       <nav class="hidden md:flex items-center gap-8">
         <a href="#our-games" class="text-base font-semibold text-[#111111] hover:text-[#0077B6] transition-colors py-2">Our Games</a>
         <a href="#community" class="text-base font-semibold text-[#111111] hover:text-[#0077B6] transition-colors py-2">Community</a>
-        <button id="headerQuickDetailsBtn" type="button" onclick="window.solaraOpenDetailsModal()" class="text-base font-semibold text-[#111111] hover:text-[#0077B6] transition-colors py-2 cursor-pointer">
+        <button type="button" onclick="window.solaraOpenDetailsModal()" class="text-base font-semibold text-[#111111] hover:text-[#0077B6] transition-colors py-2 cursor-pointer">
           Devlog &amp; Media
         </button>
       </nav>
 
-      <!-- Right Action Controls -->
       <div class="flex items-center gap-2 sm:gap-3">
         <div id="headerAdminBadge" class="hidden items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0077B6]/10 border border-[#0077B6]/30 text-xs font-bold text-[#0077B6]">
           <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
           <span>solara</span>
-          <button id="headerSignOutBtn" type="button" onclick="window.solaraSignOut()" class="ml-1 underline hover:text-[#111111] cursor-pointer">Log Out</button>
+          <button type="button" onclick="window.solaraSignOut()" class="ml-1 underline hover:text-[#111111] cursor-pointer">Log Out</button>
         </div>
-
         <a href="#our-games" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#111111] text-white text-sm font-semibold hover:bg-[#0077B6] transition-colors">
           Get T.A.M.E.
         </a>
-
-        <!-- Mobile Menu Button -->
-        <button id="mobileMenuBtn" type="button" onclick="window.solaraToggleMobileMenu()" aria-label="Toggle Menu" class="md:hidden p-3 rounded-full hover:bg-[#F5F5F5] text-[#111111] transition-colors cursor-pointer">
-          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
       </div>
-    </div>
-
-    <!-- Mobile Dropdown Navigation -->
-    <div id="mobileMenuPanel" class="hidden md:hidden bg-white border-b border-[#E5E5E5] px-4 pt-3 pb-6 space-y-2.5 shadow-lg">
-      <a href="#our-games" onclick="window.solaraCloseMobileMenu()" class="block py-3 px-4 rounded-xl text-lg font-bold text-[#111111] hover:bg-[#F5F5F5]">Our Games</a>
-      <a href="#community" onclick="window.solaraCloseMobileMenu()" class="block py-3 px-4 rounded-xl text-lg font-bold text-[#111111] hover:bg-[#F5F5F5]">Community</a>
-      <button id="mobileDevlogBtn" type="button" onclick="window.solaraCloseMobileMenu(); window.solaraOpenDetailsModal();" class="w-full text-left py-3 px-4 rounded-xl text-lg font-bold text-[#111111] hover:bg-[#F5F5F5] cursor-pointer">
-        View Details &amp; Devlog
-      </button>
-      <button id="mobileAdminBtn" type="button" onclick="window.solaraCloseMobileMenu(); window.solaraOpenAdminModal();" class="w-full text-left py-3 px-4 rounded-xl text-base font-semibold text-[#0077B6] hover:bg-[#F5F5F5] flex items-center justify-between cursor-pointer">
-        <span id="mobileAdminBtnText">Admin Login (solara)</span>
-        <span id="mobileAdminStatusTag" class="text-xs px-2.5 py-0.5 rounded-full bg-[#F5F5F5] text-[#707072]">Locked</span>
-      </button>
     </div>
   </header>
 
@@ -169,7 +124,7 @@
           </p>
 
           <div class="flex flex-wrap items-center gap-3 sm:gap-4">
-            <a href="#our-games" class="inline-flex items-center justify-center px-7 py-3.5 sm:px-8 sm:py-4 rounded-full bg-[#111111] text-white font-semibold text-sm sm:text-base hover:bg-[#0077B6] transition-all duration-200 shadow-sm">
+            <a href="#our-games" class="inline-flex items-center justify-center px-7 py-3.5 sm:px-8 sm:py-4 rounded-full bg-[#111111] text-white font-semibold text-sm sm:text-base hover:bg-[#0077B6] transition-all duration-200">
               Explore Games
             </a>
             <a href="#community" class="inline-flex items-center justify-center px-7 py-3.5 sm:px-8 sm:py-4 rounded-full bg-white text-[#111111] border border-[#CCCCCC] hover:border-[#111111] font-semibold text-sm sm:text-base transition-all duration-200">
@@ -202,16 +157,12 @@
             
             <!-- LEFT COLUMN: STATIC THUMBNAIL -->
             <div class="lg:col-span-6 relative bg-[#0B132B] flex flex-col justify-between min-h-[300px] sm:min-h-[420px] lg:min-h-[560px] select-none overflow-hidden">
-              <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" class="w-full h-full absolute inset-0 object-cover pointer-events-none" role="img" aria-label="Totally Average Mammals Existing Cover Thumbnail">
+              <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" class="w-full h-full absolute inset-0 object-cover pointer-events-none">
                 <defs>
                   <linearGradient id="tameSky" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
                     <stop offset="0%" stop-color="#023E8A"/>
                     <stop offset="50%" stop-color="#0077B6"/>
                     <stop offset="100%" stop-color="#4CC9F0"/>
-                  </linearGradient>
-                  <linearGradient id="tameGround" x1="0" y1="380" x2="0" y2="600" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#111111"/>
-                    <stop offset="100%" stop-color="#050811"/>
                   </linearGradient>
                 </defs>
                 <rect width="800" height="600" fill="url(#tameSky)"/>
@@ -219,7 +170,7 @@
                 <circle cx="580" cy="180" r="74" fill="#FFFFFF" fill-opacity="0.9"/>
                 <polygon points="0,420 230,270 460,420" fill="#03045E" fill-opacity="0.55"/>
                 <polygon points="310,430 570,250 800,430" fill="#023E8A" fill-opacity="0.7"/>
-                <rect x="0" y="410" width="800" height="190" fill="url(#tameGround)"/>
+                <rect x="0" y="410" width="800" height="190" fill="#111111"/>
                 <line x1="0" y1="410" x2="800" y2="410" stroke="#4CC9F0" stroke-width="4"/>
               </svg>
 
@@ -283,7 +234,7 @@
                         </div>
                       </label>
 
-                      <button id="togglePerStoreDrawerBtn" type="button" onclick="window.solaraTogglePerStoreDrawer()" class="px-3.5 py-2 rounded-full bg-white border border-[#CCCCCC] hover:border-[#111111] text-xs font-semibold text-[#111111] transition-colors cursor-pointer">
+                      <button type="button" onclick="window.solaraTogglePerStoreDrawer()" class="px-3.5 py-2 rounded-full bg-white border border-[#CCCCCC] hover:border-[#111111] text-xs font-semibold text-[#111111] transition-colors cursor-pointer">
                         Per-Store / Links
                       </button>
                     </div>
@@ -302,7 +253,7 @@
                     <span id="activeCountBadge" class="text-xs font-semibold text-[#0077B6]">6 of 6 Available</span>
                   </div>
 
-                  <div id="cardDownloadButtonsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <div id="cardDownloadButtonsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 transition-all duration-300">
                     <!-- Rendered dynamically -->
                   </div>
                 </div>
@@ -313,13 +264,10 @@
                 <button
                   type="button"
                   onclick="window.solaraOpenDetailsModal()"
-                  class="w-full py-4 px-8 rounded-full bg-[#111111] hover:bg-[#0077B6] active:scale-[0.99] text-white font-bold text-base tracking-wide transition-all duration-200 flex items-center justify-center gap-2.5 shadow-sm cursor-pointer"
+                  class="w-full py-4 px-8 rounded-full bg-[#111111] hover:bg-[#0077B6] text-white font-bold text-base tracking-wide transition-all duration-200 flex items-center justify-center gap-2.5 cursor-pointer"
                 >
                   <span>View Details</span>
                   <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-white/15">4 Media &amp; Devlog</span>
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                  </svg>
                 </button>
               </div>
             </div>
@@ -346,11 +294,11 @@
             </p>
 
             <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-              <button type="button" onclick="window.solaraShowDiscordToast()" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-white text-[#111111] hover:bg-[#4CC9F0] hover:text-[#111111] font-bold text-base transition-all duration-200 cursor-pointer">
+              <button type="button" onclick="window.solaraShowDiscordToast()" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-white text-[#111111] hover:bg-[#4CC9F0] font-bold text-base transition-all cursor-pointer">
                 <span>Join Discord Server</span>
               </button>
 
-              <a href="https://www.youtube.com/@solara.dev-fr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-transparent border-2 border-white/30 hover:border-white hover:bg-white/10 text-white font-bold text-base transition-all duration-200">
+              <a href="https://www.youtube.com/@solara.dev-fr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-transparent border-2 border-white/30 hover:border-white text-white font-bold text-base transition-all">
                 <span>YouTube (@solara.dev-fr)</span>
               </a>
             </div>
@@ -360,92 +308,55 @@
     </section>
   </main>
 
-  <!-- VIEW DETAILS MODAL -->
-  <div id="gameDetailsModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-3 sm:p-6 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="detailsModalTitle">
-    <div class="bg-white w-full max-w-4xl rounded-3xl shadow-2xl border border-[#E5E5E5] overflow-hidden my-auto max-h-[92vh] flex flex-col">
-      
-      <div class="px-5 sm:px-8 py-4 sm:py-5 border-b border-[#E5E5E5] flex items-center justify-between bg-white shrink-0">
-        <div>
-          <span class="text-[11px] font-bold uppercase tracking-widest text-[#0077B6]">Solara Studio &bull; Game Dossier</span>
-          <h3 id="detailsModalTitle" class="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#111111] leading-none mt-0.5">
-            Totally Average Mammals Existing
-          </h3>
-        </div>
-        <button type="button" onclick="window.solaraCloseDetailsModal()" aria-label="Close Details" class="p-2.5 rounded-full bg-[#F5F5F5] hover:bg-[#111111] hover:text-white text-[#111111] transition-colors cursor-pointer">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
+  <!-- COOKIE CONSENT BANNER -->
+  <div id="cookieBanner" class="fixed bottom-0 left-0 right-0 z-50 bg-[#111111] text-white border-t border-white/10 p-4 sm:p-6 transform translate-y-full transition-transform duration-300">
+    <div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs sm:text-sm text-white/80 text-center sm:text-left">
+        We use essential cookies to maintain your admin session and analytics for Solara Studio. By continuing to browse, you agree to our cookie policy.
+      </p>
+      <div class="flex items-center gap-3 shrink-0">
+        <button type="button" onclick="window.solaraAcceptCookies()" class="px-6 py-2.5 rounded-full bg-[#4CC9F0] hover:bg-white text-[#111111] font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer">
+          Accept All
         </button>
       </div>
+    </div>
+  </div>
 
-      <div class="p-5 sm:p-8 overflow-y-auto space-y-8">
-        <!-- SWIPEABLE 4-THUMBNAIL GALLERY -->
-        <div>
-          <div class="flex items-center justify-between mb-3">
-            <div class="flex items-center gap-2">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#111111]">Media Gallery (Swipe or Drag)</span>
-              <span id="slideCounterText" class="px-2.5 py-0.5 rounded-full bg-[#F5F5F5] text-xs font-bold text-[#0077B6]">1 / 4</span>
-            </div>
-            <div class="flex items-center gap-2">
-              <button type="button" onclick="window.solaraPrevSlide()" aria-label="Previous Thumbnail" class="p-2 rounded-full bg-[#F5F5F5] hover:bg-[#111111] hover:text-white text-[#111111] transition-colors cursor-pointer">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
-              </button>
-              <button type="button" onclick="window.solaraNextSlide()" aria-label="Next Thumbnail" class="p-2 rounded-full bg-[#F5F5F5] hover:bg-[#111111] hover:text-white text-[#111111] transition-colors cursor-pointer">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
-              </button>
-            </div>
-          </div>
-
-          <div id="gallerySwipeViewport" class="relative w-full rounded-2xl overflow-hidden bg-[#0B132B] border border-[#E5E5E5] select-none touch-pan-y cursor-grab active:cursor-grabbing">
-            <div id="gallerySlidesTrack" class="flex transition-transform duration-300 ease-out" style="transform: translateX(0%);">
-              <div class="w-full shrink-0 relative aspect-[16/9] bg-[#0B132B] flex items-center justify-center text-white font-bold text-lg">Thumbnail 1: Meadow Sandbox</div>
-              <div class="w-full shrink-0 relative aspect-[16/9] bg-[#111827] flex items-center justify-center text-white font-bold text-lg">Thumbnail 2: Zero-G Lab</div>
-              <div class="w-full shrink-0 relative aspect-[16/9] bg-[#023E8A] flex items-center justify-center text-white font-bold text-lg">Thumbnail 3: Mammal Tower</div>
-              <div class="w-full shrink-0 relative aspect-[16/9] bg-[#111111] flex items-center justify-center text-white font-bold text-lg">Thumbnail 4: Wipeout Gauntlet</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ALL AVAILABLE DOWNLOADS -->
-        <div class="bg-[#F5F5F5] rounded-2xl p-5 sm:p-6 border border-[#E5E5E5]">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+  <!-- VIEW DETAILS MODAL -->
+  <div id="gameDetailsModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-3 sm:p-6 overflow-y-auto" role="dialog" aria-modal="true">
+    <div class="bg-white w-full max-w-4xl rounded-3xl shadow-2xl border border-[#E5E5E5] overflow-hidden my-auto max-h-[92vh] flex flex-col">
+      <div class="px-5 sm:px-8 py-4 sm:py-5 border-b border-[#E5E5E5] flex items-center justify-between bg-white shrink-0">
+        <h3 class="font-display text-2xl sm:text-3xl uppercase tracking-tight text-[#111111]">Totally Average Mammals Existing</h3>
+        <button type="button" onclick="window.solaraCloseDetailsModal()" class="p-2 rounded-full bg-[#F5F5F5] hover:bg-[#111111] hover:text-white transition-colors cursor-pointer">✕</button>
+      </div>
+      <div class="p-5 sm:p-8 overflow-y-auto space-y-6">
+        <div class="bg-[#F5F5F5] rounded-2xl p-5 border border-[#E5E5E5]">
+          <div class="flex items-center justify-between mb-4">
             <h4 class="font-display text-2xl uppercase tracking-tight text-[#111111]">All Available Downloads</h4>
-            <span id="modalAvailableBadge" class="px-3 py-1 rounded-full bg-[#111111] text-white text-xs font-bold">6 Platforms Live</span>
+            <span id="modalAvailableBadge" class="px-3 py-1 rounded-full bg-[#111111] text-white text-xs font-bold">6 Live</span>
           </div>
           <div id="modalDownloadsList" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3"></div>
-        </div>
-
-        <!-- DEVLOG SECTION -->
-        <div>
-          <h4 class="font-display text-2xl uppercase tracking-tight text-[#111111] mb-4">Development Log</h4>
-          <div class="space-y-4">
-            <div class="p-5 rounded-2xl border border-[#E5E5E5] bg-white">
-              <h5 class="font-bold text-base text-[#111111] mb-1">v0.4.2 — Inverse-Kinematics &amp; 90Hz Boost</h5>
-              <p class="text-sm text-[#111111]/80">Optimized active-ragdoll spine solver and native hand-tracking gestures.</p>
-            </div>
-          </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ADMIN LOGIN MODAL (Simple Username & Password) -->
+  <!-- ADMIN LOGIN MODAL -->
   <div id="adminLoginModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
     <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-[#E5E5E5] overflow-hidden">
       <div class="px-6 py-5 border-b border-[#E5E5E5] flex items-center justify-between">
         <h3 class="font-display text-2xl uppercase tracking-tight text-[#111111]">Admin Sign In</h3>
         <button type="button" onclick="window.solaraCloseAdminModal()" class="p-2 rounded-full bg-[#F5F5F5] hover:bg-[#111111] hover:text-white transition-colors cursor-pointer">✕</button>
       </div>
-
       <form id="adminLoginForm" class="p-6 space-y-4">
         <p class="text-xs text-[#707072]">Sign in with your <strong class="text-[#111111]">solara</strong> username and password.</p>
         <div>
           <label class="block text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">Username</label>
-          <input type="text" id="adminIdentifierInput" required autocomplete="username" placeholder="solara" class="w-full px-4 py-3 rounded-xl bg-[#F5F5F5] border border-[#E5E5E5] text-sm font-medium text-[#111111]" />
+          <input type="text" id="adminIdentifierInput" required autocomplete="username" placeholder="solara" class="w-full px-4 py-3 rounded-xl bg-[#F5F5F5] border border-[#E5E5E5] text-sm text-[#111111]" />
         </div>
         <div>
           <label class="block text-xs font-bold uppercase tracking-wider text-[#111111] mb-1.5">Password</label>
-          <input type="password" id="adminPasswordInput" required autocomplete="current-password" placeholder="••••••••••••" class="w-full px-4 py-3 rounded-xl bg-[#F5F5F5] border border-[#E5E5E5] text-sm font-medium text-[#111111]" />
+          <input type="password" id="adminPasswordInput" required autocomplete="current-password" placeholder="••••••••••••" class="w-full px-4 py-3 rounded-xl bg-[#F5F5F5] border border-[#E5E5E5] text-sm text-[#111111]" />
         </div>
         <p id="adminLoginError" class="hidden text-xs font-semibold text-red-600 bg-red-50 border border-red-200 rounded-xl px-3.5 py-2.5"></p>
         <button id="adminSubmitBtn" type="submit" class="w-full py-3.5 px-6 rounded-full bg-[#111111] hover:bg-[#0077B6] text-white font-bold text-sm transition-colors cursor-pointer">Unlock Studio Controls</button>
@@ -464,7 +375,7 @@
     </div>
   </div>
 
-  <!-- SCRIPT & SUPABASE REAL-TIME SYNC -->
+  <!-- SUPABASE & APP LOGIC -->
   <script>
     (function () {
       const SUPABASE_URL = 'https://sodjmefbslbxrlyafoqj.supabase.co';
@@ -474,21 +385,18 @@
         if (window.supabase && typeof window.supabase.createClient === 'function') {
           supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
         }
-      } catch (e) {
-        console.warn('Supabase initialization warning:', e);
-      }
+      } catch (e) {}
 
       let isAdminAuthenticated = false;
       let currentAdminUsername = '';
-      let currentSlideIndex = 0;
 
       const platforms = [
-        { id: 'itch', dbColumn: 'itch_available', urlColumn: 'itch_url', name: 'Itch.io', tag: 'DRM-Free PC / VR', url: 'https://itch.io', available: true },
-        { id: 'meta', dbColumn: 'quest_available', urlColumn: 'quest_url', name: 'Meta Quest Store', tag: 'Quest 2 / 3 / Pro', url: 'https://www.meta.com/experiences/', available: true },
-        { id: 'steam', dbColumn: 'steam_available', urlColumn: 'steam_url', name: 'Steam', tag: 'PC & SteamVR', url: 'https://store.steampowered.com/', available: true },
-        { id: 'sidequest', dbColumn: 'sidequest_available', urlColumn: 'sidequest_url', name: 'SideQuest', tag: 'Early VR Builds', url: 'https://sidequestvr.com/', available: true },
-        { id: 'pico', dbColumn: 'pico_available', urlColumn: 'pico_url', name: 'Pico Store', tag: 'Pico 4 / Ultra', url: 'https://www.picoxr.com/', available: true },
-        { id: 'github', dbColumn: 'github_available', urlColumn: 'github_url', name: 'GitHub', tag: 'Releases & SDK', url: 'https://github.com/', available: true }
+        { id: 'itch', dbColumn: 'itch_available', urlColumn: 'itch_url', name: 'Itch.io', url: 'https://itch.io', available: true },
+        { id: 'meta', dbColumn: 'quest_available', urlColumn: 'quest_url', name: 'Meta Quest Store', url: 'https://www.meta.com/experiences/', available: true },
+        { id: 'steam', dbColumn: 'steam_available', urlColumn: 'steam_url', name: 'Steam', url: 'https://store.steampowered.com/', available: true },
+        { id: 'sidequest', dbColumn: 'sidequest_available', urlColumn: 'sidequest_url', name: 'SideQuest', url: 'https://sidequestvr.com/', available: true },
+        { id: 'pico', dbColumn: 'pico_available', urlColumn: 'pico_url', name: 'Pico Store', url: 'https://www.picoxr.com/', available: true },
+        { id: 'github', dbColumn: 'github_available', urlColumn: 'github_url', name: 'GitHub', url: 'https://github.com/', available: true }
       ];
 
       function showToast(title, message, isWarning = false) {
@@ -501,7 +409,19 @@
         setTimeout(() => { toast.classList.add('translate-y-24', 'opacity-0'); }, 3200);
       }
 
-      // Modal Controls
+      // Cookie Banner Logic
+      window.solaraAcceptCookies = () => {
+        localStorage.setItem('solara_cookie_consent', 'true');
+        document.getElementById('cookieBanner').classList.add('translate-y-full');
+      };
+
+      if (!localStorage.getItem('solara_cookie_consent')) {
+        setTimeout(() => {
+          const banner = document.getElementById('cookieBanner');
+          if (banner) banner.classList.remove('translate-y-full');
+        }, 1000);
+      }
+
       window.solaraOpenDetailsModal = () => {
         document.getElementById('gameDetailsModal').classList.remove('hidden');
         document.getElementById('gameDetailsModal').classList.add('flex');
@@ -519,22 +439,6 @@
         showToast('Solara Studio Discord', 'Invite ready! Join our community server.');
       };
 
-      // Gallery Swipe Controls
-      window.solaraNextSlide = () => {
-        currentSlideIndex = (currentSlideIndex + 1) % 4;
-        updateGallerySlide();
-      };
-      window.solaraPrevSlide = () => {
-        currentSlideIndex = (currentSlideIndex - 1 + 4) % 4;
-        updateGallerySlide();
-      };
-      function updateGallerySlide() {
-        const track = document.getElementById('gallerySlidesTrack');
-        if (track) track.style.transform = `translateX(-${currentSlideIndex * 100}%)`;
-        document.getElementById('slideCounterText').textContent = `${currentSlideIndex + 1} / 4`;
-      }
-
-      // Admin Authentication UI
       function updateAdminLockUI() {
         const masterToggle = document.getElementById('masterAvailabilityToggle');
         const masterWrapper = document.getElementById('masterToggleWrapper');
@@ -576,11 +480,10 @@
         currentAdminUsername = '';
         updateAdminLockUI();
         renderStoreUI();
-        showToast('Signed Out', 'Controls locked for public visitors.', true);
+        showToast('Signed Out', 'Controls locked.', true);
       }
       window.solaraSignOut = handleAdminSignOut;
 
-      // Login form handling mapping 'solara' username to solara.dev@proton.me
       const loginForm = document.getElementById('adminLoginForm');
       if (loginForm) {
         loginForm.addEventListener('submit', async (e) => {
@@ -589,7 +492,7 @@
           const username = document.getElementById('adminIdentifierInput').value.trim().toLowerCase();
           const password = document.getElementById('adminPasswordInput').value;
           
-          // Map 'solara' username directly to your Proton email
+          // Map username 'solara' to solara.dev@proton.me
           const email = username === 'solara' ? 'solara.dev@proton.me' : `${username}@proton.me`;
 
           const btn = document.getElementById('adminSubmitBtn');
@@ -624,10 +527,10 @@
       function renderStoreUI() {
         const available = platforms.filter(p => p.available);
         document.getElementById('activeCountBadge').textContent = `${available.length} of ${platforms.length} Available`;
-        document.getElementById('modalAvailableBadge').textContent = `${available.length} Platforms Live`;
+        document.getElementById('modalAvailableBadge').textContent = `${available.length} Live`;
 
         document.getElementById('cardDownloadButtonsGrid').innerHTML = platforms.map(p => p.available ? `
-          <a href="${p.url}" target="_blank" rel="noopener" class="flex items-center justify-between px-4 py-3 rounded-full bg-white border border-[#CCCCCC] hover:border-[#111111] hover:bg-[#111111] hover:text-white transition-all duration-300 transform">
+          <a href="${p.url}" target="_blank" rel="noopener" class="flex items-center justify-between px-4 py-3 rounded-full bg-white border border-[#CCCCCC] hover:border-[#111111] hover:bg-[#111111] hover:text-white transition-all duration-300">
             <span class="text-sm font-bold">${p.name}</span>
             <span class="text-xs uppercase tracking-wider text-[#707072]">Download &rarr;</span>
           </a>
@@ -639,7 +542,7 @@
         `).join('');
 
         document.getElementById('perStoreTogglePanel').innerHTML = platforms.map(p => `
-          <div class="p-3 rounded-xl bg-white border border-[#E5E5E5] space-y-2 transition-all">
+          <div class="p-3 rounded-xl bg-white border border-[#E5E5E5] space-y-2">
             <div class="flex items-center justify-between">
               <span class="text-xs font-bold text-[#111111]">${p.name}</span>
               <label class="inline-flex items-center gap-2 ${isAdminAuthenticated ? 'cursor-pointer' : 'opacity-60 cursor-not-allowed'}">
@@ -648,7 +551,7 @@
               </label>
             </div>
             ${isAdminAuthenticated ? `
-              <input type="url" data-store-url="${p.id}" value="${p.url}" class="w-full px-3 py-1.5 rounded-lg bg-[#F5F5F5] border border-[#E5E5E5] text-xs" />
+              <input type="url" data-store-url="${p.id}" value="${p.url}" class="w-full px-3 py-1.5 rounded-lg bg-[#F5F5F5] border border-[#E5E5E5] text-xs text-[#111111]" />
             ` : ''}
           </div>
         `).join('');
