@@ -605,9 +605,17 @@
         }
       });
 
-      async function initRealtimeSync() {
+      async function initSessionAndSync() {
         if (!supabaseClient) return;
         try {
+          // Stay signed in session check on load
+          const { data: { session } } = await supabaseClient.auth.getSession();
+          if (session) {
+            isAdminAuthenticated = true;
+            currentAdminUsername = 'solara';
+            updateAdminLockUI();
+          }
+
           const { data } = await supabaseClient.from('game_status').select('*').eq('id', 'tame_game').single();
           if (data) {
             platforms.forEach(p => {
@@ -616,6 +624,7 @@
             });
             renderStoreUI();
           }
+
           supabaseClient.channel('game_status_changes')
             .on('postgres_changes', { event: '*', schema: 'public', table: 'game_status', filter: 'id=eq.tame_game' }, (payload) => {
               const newRow = payload.new;
@@ -634,7 +643,7 @@
 
       updateAdminLockUI();
       renderStoreUI();
-      initRealtimeSync();
+      initSessionAndSync();
     })();
   </script>
 </body>
